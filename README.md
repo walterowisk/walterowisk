@@ -19,9 +19,9 @@ Cheers!
 
 <div  class="snake"  align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/walterowisk/walterowisk/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/walterowisk/walterowisk/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/walterowisk/walterowisk/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/walterwebdev/walterwebdev/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/walterwebdev/walterwebdev/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/walterwebdev/walterwebdev/output/github-contribution-grid-snake.svg">
 </picture>
 </div>
 
@@ -29,24 +29,24 @@ Cheers!
 
 # :bar_chart: Github Stats
 <p  class="Profile Views Badge"  align="center"> 
-<img  src="https://komarev.com/ghpvc/?username=walterowisk&label=Profile%20views&color=79c847&style=for-the-badge"  alt="walterowisk" />
+<img  src="https://komarev.com/ghpvc/?username=walterwebdev&label=Profile%20views&color=79c847&style=for-the-badge"  alt="walterwebdev" />
 </p>
 
 <div>
   
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=walterowisk&bg_color=0A0C10&color=be91f2&line=628fdb&point=57bdad&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=walterwebdev&bg_color=0A0C10&color=be91f2&line=628fdb&point=57bdad&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 
 </div>
 
 <div  align="center"  style="display: inline_block">
 
-<a  href="https://github.com/walterowisk">
+<a  href="https://github.com/walterwebdev">
 
-<img src="https://github-readme-stats.vercel.app/api?username=walterowisk&show_icons=true&theme=tokyonight&bg_color=0A0C10&include_all_commits=true&count_private=true&hide_border=true&border_radius="/>
+<img src="https://github-readme-stats.vercel.app/api?username=walterwebdev&show_icons=true&theme=tokyonight&bg_color=0A0C10&include_all_commits=true&count_private=true&hide_border=true&border_radius="/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=walterowisk&layout=compact&langs_count=8&theme=tokyonight&bg_color=0A0C10&hide_border=true&border_radius="/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=walterwebdev&layout=compact&langs_count=8&theme=tokyonight&bg_color=0A0C10&hide_border=true&border_radius="/>
 
 </div>
 
@@ -54,9 +54,9 @@ Cheers!
 
 <div  align="center"  style="display: inline_block">
 
-<a  href="https://streak-stats.demolab.com/?user=walterowisk&theme=tokyonight&hide_border=true&date_format=M%20j[,%20Y]&background=0A0C10" target="_blank"></a>
+<a  href="https://streak-stats.demolab.com/?user=walterwebdev&theme=tokyonight&hide_border=true&date_format=M%20j[,%20Y]&background=0A0C10" target="_blank"></a>
 
-<img src="https://streak-stats.demolab.com?user=walterowisk&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&background=0A0C10"/>
+<img src="https://streak-stats.demolab.com?user=walterwebdev&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&background=0A0C10"/>
 
 </div>
 
